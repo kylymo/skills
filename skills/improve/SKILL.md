@@ -66,3 +66,9 @@ Every plan must include exact files and symbols, current-state evidence, reposit
 - `reconcile`: compare existing plans with the current repository, refresh drifted evidence, and mark independently fixed findings as rejected.
 
 Do not publish plans externally or execute them. The output of this skill is the local audit and plan files.
+
+## Issue handoff from findings
+
+When the requester explicitly asks to turn findings into GitHub issues, preserve the read-only audit boundary for the repository itself but treat issue creation as an explicitly authorized external side effect. Create one self-contained issue per selected finding, using the corresponding plan as the issue body or a concise equivalent. Before creating issues, inspect the repository's existing issue list and labels to avoid duplicates and use labels that actually exist. After creation, verify every returned issue number/URL with a read-back query and record the verified links in `plans/README.md`. Do not claim issue creation succeeded based only on a shell command that did not return issue URLs.
+
+For GitHub clone/review workflows, if the requested `gh repo clone` transport fails because of local SSH host-key or credential setup, verify repository visibility/access with `gh repo view`, then use HTTPS cloning as a fallback rather than treating the repository as inaccessible. Record the transport fallback in the audit notes, but do not encode setup-specific failures as repository findings.
