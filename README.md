@@ -13,7 +13,12 @@ skills/
 │   └── references/
 │       ├── audit-playbook.md
 │       └── plan-template.md
-└── README.md
+└── pr-review-scope-and-severity/
+    ├── SKILL.md
+    └── references/
+        ├── finding-template.md
+        ├── review-checklist.md
+        └── upgrade-pr-review.md
 ```
 
 ## Available skills
@@ -21,6 +26,7 @@ skills/
 | Skill | Purpose |
 |---|---|
 | [`improve`](skills/improve/SKILL.md) | Read-only senior codebase audits and self-contained implementation plans |
+| [`pr-review-scope-and-severity`](skills/pr-review-scope-and-severity/SKILL.md) | Classify mixed-scope PR risk, generated churn, review severity, and simplification opportunities |
 
 ## Installing a skill
 
