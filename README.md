@@ -13,12 +13,14 @@ skills/
 │   └── references/
 │       ├── audit-playbook.md
 │       └── plan-template.md
-└── pr-review-scope-and-severity/
-    ├── SKILL.md
-    └── references/
-        ├── finding-template.md
-        ├── review-checklist.md
-        └── upgrade-pr-review.md
+├── pr-review-scope-and-severity/
+│   ├── SKILL.md
+│   └── references/
+│       ├── finding-template.md
+│       ├── review-checklist.md
+│       └── upgrade-pr-review.md
+└── technical-project-manager/
+    └── SKILL.md
 ```
 
 ## Available skills
@@ -27,6 +29,7 @@ skills/
 |---|---|
 | [`improve`](skills/improve/SKILL.md) | Read-only senior codebase audits and self-contained implementation plans |
 | [`pr-review-scope-and-severity`](skills/pr-review-scope-and-severity/SKILL.md) | Classify mixed-scope PR risk, generated churn, review severity, and simplification opportunities |
+| [`technical-project-manager`](skills/technical-project-manager/SKILL.md) | Turn product specifications into verified GitHub milestones, epics, issues, dependencies, labels, and PR governance |
 
 ## Installing a skill
 
